@@ -306,7 +306,7 @@ h2.big{font-size:clamp(36px,6vw,56px);letter-spacing:2px}
     <h3>Payment</h3>
     <p class="secure">Choose how you'd like to pay.</p>
     <div class="opts">
-      <label class="opt"><input type="radio" name="pay" value="online" checked><span><b>Pay online</b><small>Pay by card through our secure payment page.</small></span></label>
+      <label class="opt"><input type="radio" name="pay" value="online" checked><span><b>Pay online</b><small>Pay by card, Apple Pay or Klarna through our secure Stripe page. Pick your colour there.</small></span></label>
       <label class="opt"><input type="radio" name="pay" value="whatsapp"><span><b>Order on WhatsApp</b><small>Send your order to us on WhatsApp and pay by e-Transfer.</small></span></label>
     </div>
     <div class="total"><div><b>Total</b><br><small id="coCount">1 item</small></div><b id="coTotal">CA$0</b></div>
@@ -358,7 +358,7 @@ h2.big{font-size:clamp(36px,6vw,56px);letter-spacing:2px}
       </div>
       <div class="desc">
         <p id="sel">Color: Black &amp; Copper</p>
-        <p>Synthetic Blend</p>
+        <p>Futura Synthetic Blend</p>
         <p>Band wig</p>
         <p>Length: 18 inches</p>
         <p>Please note that due to camera/phone/lighting/angle/model height/mannequin shot, etc., color, volume and length may appear slightly different from what is shown on camera.</p>
@@ -511,7 +511,7 @@ document.getElementById('cform').addEventListener('submit',e=>{e.preventDefault(
 const t='Hi MTOK Hair!\nName: '+v('cn')+'\nEmail: '+v('ce')+'\nPhone: '+v('cp')+'\n\n'+v('cc2');
 const go=()=>{window.open('https://ig.me/m/mtok_hair','_blank','noopener');};navigator.clipboard.writeText(t).then(()=>{m.innerHTML='Your message is copied. Instagram is opening, just paste it and send! <a href="https://ig.me/m/mtok_hair" target="_blank" rel="noopener">Open Instagram</a>';go();},()=>{m.textContent='Send this to @mtok_hair on Instagram: '+t;go();});});
 
-const PAY_LINK='';   // paste your Stripe/Square/Shopify payment link here
+const PAY_LINK='https://buy.stripe.com/eVq00jeJ02dw4ng5211Nu00';   // paste your Stripe/Square/Shopify payment link here
 const WA_NUMBER='12899311324';  // your WhatsApp number, digits only with country code, e.g. 14165551234
 const co=document.getElementById('checkout');
 function wigTotal(){return cart.reduce((a,c)=>a+(c.box?0:75*c.q),0);}
